@@ -105,7 +105,3 @@ Sovitut säännöt:
 - Peräkkäiset laskut: jos operaattori on jo valittu (5 + 3 +), lasketaan välitulos ensin.
 - =: laskee `edellinen operaattori luku`, näyttää tuloksen, asettaa `uusiLuku = true`.
 - Reunatapaukset: jako nollalla, operaattori painettu kahdesti, liukulukuvirhe (0.1 + 0.2).
-
-## Tarkistettava mallista
-
-Mitä mallin C ja % tekevät täsmälleen. Yllä on oletus, joka korjataan tarvittaessa.
