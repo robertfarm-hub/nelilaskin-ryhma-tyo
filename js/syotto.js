@@ -32,3 +32,24 @@ function lisaaPilkku() {
 const pilkkuPainike = document.querySelector('.pilkku');
 
 pilkkuPainike.addEventListener('click', lisaaPilkku);
+
+// AC: palauttaa koko laskimen alkutilaan.
+function nollaaKaikki() {
+  tila.luku = '0';
+  tila.edellinen = null;
+  tila.operaattori = null;
+  tila.uusiLuku = false;
+  paivitaNaytto();
+}
+
+// C: nollaa vain näytöllä olevan luvun. Edellinen luku ja operaattori säilyvät.
+function nollaaLuku() {
+  tila.luku = '0';
+  paivitaNaytto();
+}
+
+const acPainike = document.querySelector('.tyhjenna-kaikki');
+const cPainike = document.querySelector('.tyhjenna');
+
+acPainike.addEventListener('click', nollaaKaikki);
+cPainike.addEventListener('click', nollaaLuku);
