@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nelilaskin</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/yhteinen.js" defer></script>
+  <script src="js/syotto.js" defer></script>
+  <script src="js/laskenta.js" defer></script>
+</head>
+<body>
+
+  <main class="laskin">
+    <output id="naytto">0</output>
+    <section class="napit" aria-label="Laskimen näppäimet">
+      <button class="nappi tyhjenna-kaikki">AC</button>
+      <button class="nappi tyhjenna">C</button>
+      <button class="nappi prosentti">%</button>
+      <button class="nappi operaattori" data-arvo="/">÷</button>
+
+      <button class="nappi numero" data-arvo="7">7</button>
+      <button class="nappi numero" data-arvo="8">8</button>
+      <button class="nappi numero" data-arvo="9">9</button>
+      <button class="nappi operaattori" data-arvo="*">×</button>
+
+      <button class="nappi numero" data-arvo="4">4</button>
+      <button class="nappi numero" data-arvo="5">5</button>
+      <button class="nappi numero" data-arvo="6">6</button>
+      <button class="nappi operaattori" data-arvo="-">−</button>
+
+      <button class="nappi numero" data-arvo="1">1</button>
+      <button class="nappi numero" data-arvo="2">2</button>
+      <button class="nappi numero" data-arvo="3">3</button>
+      <button class="nappi operaattori" data-arvo="+">+</button>
+
+      <button class="nappi nappi-levea numero" data-arvo="0">0</button>
+      <button class="nappi pilkku">,</button>
+      <button class="nappi yhtakuin">=</button>
+    </section>
+  </main>
+
+</body>
+</html>
