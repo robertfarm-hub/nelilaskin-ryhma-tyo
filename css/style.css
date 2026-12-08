@@ -1,0 +1,100 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #f0f2f5;
+}
+
+.laskin {
+  background-color: #22252a;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  width: 320px;
+}
+
+#naytto {
+  display: block;
+  width: 100%;
+  height: 70px;
+  background-color: #181a1d;
+  color: #ffffff;
+  font-size: 2.2rem;
+  text-align: right;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.napit {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.nappi {
+  height: 60px;
+  font-size: 1.4rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: #33373e;
+  color: #ffffff;
+  transition: background-color 0.15s, transform 0.05s;
+}
+
+.nappi:hover {
+  background-color: #424750;
+}
+
+.nappi:active {
+  transform: scale(0.96);
+}
+
+.nappi-levea {
+  grid-column: span 2;
+}
+
+.operaattori {
+  background-color: #ff9f0a;
+  font-weight: bold;
+}
+
+.operaattori:hover {
+  background-color: #ffb340;
+}
+
+.tyhjenna-kaikki,
+.tyhjenna {
+  background-color: #e63946;
+}
+
+.tyhjenna-kaikki:hover,
+.tyhjenna:hover {
+  background-color: #f25c66;
+}
+
+.prosentti {
+  background-color: #5c6370;
+}
+
+.prosentti:hover {
+  background-color: #707887;
+}
+
+.yhtakuin {
+  background-color: #2a9d8f;
+  font-weight: bold;
+}
+
+.yhtakuin:hover {
+  background-color: #38b2a3;
+}
